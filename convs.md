@@ -1,6 +1,7 @@
 You can use convs like here
 ------------
 Conv1d
+-----------
 ``` python
 from okrolearn.src.okrolearn import *
 def test_conv1d_layer():
@@ -51,7 +52,7 @@ def test_conv1d_layer():
 test_conv1d_layer()
 
 ```
-_________________
+--------------------
 Conv2d
 ``` python
 from okrolearn.src.okrolearn import *
