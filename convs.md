@@ -52,8 +52,9 @@ def test_conv1d_layer():
 test_conv1d_layer()
 
 ```
---------------------
+_____________
 Conv2d
+------------
 ``` python
 from okrolearn.src.okrolearn import *
 
@@ -124,6 +125,7 @@ test_conv2d_layer()
 ```
 _______________
 Conv3d
+----------------
 ``` python
 from okrolearn.src.okrolearn import *
 
