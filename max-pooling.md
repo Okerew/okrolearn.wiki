@@ -1,6 +1,5 @@
 You can use max pooling like here
 ``` python
-import numpy as np
 from okrolearn.src.okrolearn import *
 def test_max_pooling():
     # Create a sample input (e.g., a 4x4 image with a single channel)
