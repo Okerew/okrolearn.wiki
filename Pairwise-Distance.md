@@ -1,6 +1,6 @@
 You can use pairwise distance layer like here
 ``` python
-from okrolearn.src.okrolearn import NeuralNetwork, Tensor, PairwiseDistance, MSELoss
+from okrolearn.src.okrolearn import NeuralNetwork, Tensor, PairwiseDistance, MSELoss, np
 
 def test_pairwise_distance():
     # Test initialization
