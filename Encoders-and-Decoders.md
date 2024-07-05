@@ -1,4 +1,5 @@
 You can use encoders and decoders like here
+---------------------
 ``` python
 from okrolearn.src.okrolearn import Encoder, Decoder, Tensor, np
 def test_encoder_decoder():
@@ -29,8 +30,9 @@ def test_encoder_decoder():
 test_encoder_decoder()
 
 ```
-<br>
-You can also use them for text managment
+________________
+Text managment
+-------------------
 ``` python
 from okrolearn.src.okrolearn import Encoder, Decoder
 from okrolearn.src.okroltext import TextToTensor, TensorToText
