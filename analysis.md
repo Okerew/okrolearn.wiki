@@ -1,4 +1,4 @@
-You can use tha analazys module so okrolearn.src.okrolanalysis like here
+This code snippet demonstrates how to use the DataAnalyzer class from the okrolanalysis module to perform various analyses on a dataset. The dataset is randomly generated with 100 samples and 5 features.
 ``` python
 from okrolearn.src.okrolearn import Tensor, np
 from okrolearn.src.okrolanalysis import DataAnalyzer
