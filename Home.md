@@ -7,3 +7,5 @@ It is supposed to be a raw implementation of combining pytorch and scikit-learn.
 So allowing for advanced data analysis while also allowing the powerfull feautures of pytorch tensors, and neural network layers. 
 <br>
 Okrolearn icon created by bing copilot ( Dalee)
+<br>
+Hatch is used for building
