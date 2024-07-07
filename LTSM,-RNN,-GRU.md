@@ -1,7 +1,7 @@
 GRU
 -------------
 ``` python
-from okrolearn.src.okrolearn import *
+from okrolearn.src.okrolearn.okrolearn import *
 
 class GRUNetwork:
     def __init__(self, input_size, hidden_size, output_size):
@@ -88,7 +88,7 @@ _____________
 LTSM
 --------------
 ``` python
-from okrolearn.src.okrolearn import *
+from okrolearn.src.okrolearn.okrolearn import *
 
 # Create a simple network with a single LSTM layer
 class SimpleNetwork:
@@ -147,7 +147,7 @@ _________
 RNN 
 ----------
 ``` python
-from okrolearn.src.okrolearn import *
+from okrolearn.src.okrolearn.okrolearn import *
 
 class RNNNetwork:
     def __init__(self, input_size, hidden_size, output_size):
