@@ -1,6 +1,6 @@
 You can use bilinear layer like here
 ``` python
-from okrolearn.src.okrolearn import BilinearLayer, Tensor, np
+from okrolearn.src.okrolearn.okrolearn import BilinearLayer, Tensor, np
 # Create a BilinearLayer
 bilinear_layer = BilinearLayer(5, 5, 3)
 
