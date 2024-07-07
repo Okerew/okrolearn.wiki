@@ -1,7 +1,7 @@
 This is a basic test for the neural network, dense layer, relu, linear, leakyrelu, elu, softsign, hardtanh, softmax
 <br>
 ``` python
-from okrolearn.src.okrolearn import *
+from okrolearn.src.okrolearn.okrolearn import *
 def print_epoch_start(epoch, total_epochs):
     print(f"Starting epoch {epoch + 1}/{total_epochs}")
 
