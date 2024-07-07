@@ -3,7 +3,7 @@ You can use convs like here
 Conv1d
 -----------
 ``` python
-from okrolearn.src.okrolearn import *
+from okrolearn.src.okrolearn.okrolearn import *
 def test_conv1d_layer():
     # Initialize layer
     in_channels, out_channels, kernel_size = 3, 2, 3
@@ -56,7 +56,7 @@ _____________
 Conv2d
 ------------
 ``` python
-from okrolearn.src.okrolearn import *
+from okrolearn.src.okrolearn.okrolearn import *
 
 # Assuming the Conv2DLayer and Tensor classes are defined as in your provided code
 
@@ -127,7 +127,7 @@ _______________
 Conv3d
 ----------------
 ``` python
-from okrolearn.src.okrolearn import *
+from okrolearn.src.okrolearn.okrolearn import *
 
 def test_conv3d_layer():
     # Initialize layer
