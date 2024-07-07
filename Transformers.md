@@ -1,6 +1,6 @@
 There is support for transformer encoders, decoders, they can be used like here
 ``` python
-from okrolearn.src.okrolearn import *
+from okrolearn.src.okrolearn.okrolearn import *
 
 
 def test_transformer():
