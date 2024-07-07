@@ -1,7 +1,7 @@
 You can use encoders and decoders like here
 ---------------------
 ``` python
-from okrolearn.src.okrolearn import Encoder, Decoder, Tensor, np
+from okrolearn.src.okrolearn.okrolearn import Encoder, Decoder, Tensor, np
 def test_encoder_decoder():
     input_dim = 784  # e.g., for MNIST images (28x28)
     hidden_dims = [256, 128]
