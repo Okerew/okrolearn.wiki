@@ -6,10 +6,12 @@ It is supposed to be a raw implementation of combining pytorch and scikit-learn.
 <br>
 So allowing for advanced data analysis while also allowing the powerfull feautures of pytorch tensors, and neural network layers. 
 <br>
-It also aims to use easy and simple syntax
+It also aims to use easy and simple syntax.
 <br>
-Okrolearn icon created by bing copilot ( Dalee)
+Okrolearn icon created by bing copilot ( Dalee).
 <br>
-Hatch is used for building
+Hatch is used for building.
+<br>
+If it is not working for you try installing it in a venv as venv is recommended.
 <br>
 # Note if you are using the library from pip replace okrolearn.src.okrolearn.{module} with okrolearn.{module}
