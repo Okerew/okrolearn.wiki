@@ -1,6 +1,6 @@
 They can be used like here
 ``` python
-from okrolearn.src.okrolearn import Tensor, NeuralNetwork, np
+from okrolearn.src.okrolearn.okrolearn import Tensor, NeuralNetwork, np
 
 
 def test_tensor_operations():
