@@ -1,7 +1,7 @@
 You can use the vision module okrolearn.src.okrolvision like here.
 ``` python
-from okrolearn.src.okrolvision import *
-from okrolearn.src.okrolearn import np, Tensor
+from okrolearn.src.okrolearn.okrolvision import *
+from okrolearn.src.okrolearn.okrolearn import np, Tensor
 # Load and process an image
 img = Image.from_file('image.jpg')
 resized_img = img.resize((224, 224))
@@ -47,7 +47,7 @@ ____________
 Videos
 ------------
 ``` python
-from okrolearn.src.okrolvision import Video, ComputerVision
+from okrolearn.src.okrolearn.okrolvision import Video, ComputerVision
 video = Video.from_file('video.mp4')
 gray_video = video.to_grayscale()
 resized_video = video.resize((640, 480))
