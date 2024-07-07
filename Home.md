@@ -11,3 +11,5 @@ It also aims to use easy and simple syntax
 Okrolearn icon created by bing copilot ( Dalee)
 <br>
 Hatch is used for building
+<br>
+# Note if you are using the library from pip replace okrolearn.src.okrolearn.{module} with okrolearn.{module}
