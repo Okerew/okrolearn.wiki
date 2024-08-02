@@ -3,7 +3,7 @@ You can use convs like here
 Conv1d
 -----------
 ``` python
-from okrolearn.src.okrolearn.okrolearn import *
+from okrolearn.okrolearn import *
 def test_conv1d_layer():
     # Initialize layer
     in_channels, out_channels, kernel_size = 3, 2, 3
