@@ -1,7 +1,7 @@
 Could you document this better You can use tha analazys module so okrolearn.src.okrolanalysis like here
 ``` python
-from okrolearn.src.okrolearn.okrolearn import Tensor, np
-from okrolearn.src.okrolearn.okrolanalysis import DataAnalyzer
+from okrolearn.okrolearn import Tensor, np
+from okrolearn.okrolanalysis import DataAnalyzer
 data = Tensor(np.random.randn(100, 5))
 target = np.random.rand(100)
 analyzer = DataAnalyzer(data)
