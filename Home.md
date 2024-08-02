@@ -16,4 +16,3 @@ If it is not working for you try installing it in a venv as venv is recommended.
 <br>
 In gpu version cupy is imported as np
 <br>
-# Note if you are using the library from pip replace okrolearn.src.okrolearn.{module} with okrolearn.{module}
