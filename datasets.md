@@ -1,6 +1,6 @@
 Datasets can be used like here
 ``` python
-from okrolearn.src.okrolearn.okrolearn import Dataset, np
+from okrolearn.okrolearn import Dataset, np
 # Create a dataset from numpy arrays
 X = np.random.randn(100, 10)
 y = np.random.randint(0, 2, (100, 1))
