@@ -1,6 +1,6 @@
 You can use sort like here for tensors
 ``` python
-from okrolearn.src.okrolearn.okrolearn import Tensor
+from okrolearn.okrolearn import Tensor
 # Create a tensor
 t = Tensor([3, 1, 4, 1, 5, 9, 2, 6])
 
