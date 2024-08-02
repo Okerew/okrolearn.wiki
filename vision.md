@@ -1,7 +1,7 @@
 You can use the vision module okrolearn.src.okrolvision like here.
 ``` python
-from okrolearn.src.okrolearn.okrolvision import *
-from okrolearn.src.okrolearn.okrolearn import np, Tensor
+from okrolearn.okrolvision import *
+from okrolearn.okrolearn import np, Tensor
 # Load and process an image
 img = Image.from_file('image.jpg')
 resized_img = img.resize((224, 224))
