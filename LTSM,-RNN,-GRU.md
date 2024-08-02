@@ -1,7 +1,7 @@
 GRU
 -------------
 ``` python
-from okrolearn.src.okrolearn.okrolearn import *
+from okrolearn.okrolearn import *
 
 class GRUNetwork:
     def __init__(self, input_size, hidden_size, output_size):
