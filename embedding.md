@@ -1,6 +1,6 @@
 You can use embedding like here
 ``` python
-from okrolearn.src.okrolearn.okrolearn import NeuralNetwork, Tensor, Embedding, np
+from okrolearn.okrolearn import NeuralNetwork, Tensor, Embedding, np
 
 def test_embedding_layer():
     # Test initialization
