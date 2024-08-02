@@ -1,6 +1,6 @@
 You can use the unpooling layers like here:
 ``` python
-from okrolearn.src.okrolearn.okrolearn import Tensor, np, MaxUnpoolingLayer, MaxPoolingLayer, AverageUnpoolingLayer, AveragePoolingLayer
+from okrolearn.okrolearn import Tensor, np, MaxUnpoolingLayer, MaxPoolingLayer, AverageUnpoolingLayer, AveragePoolingLayer
 
 def test_pooling_unpooling():
     # Create sample input data
