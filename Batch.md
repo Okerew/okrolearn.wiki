@@ -1,7 +1,7 @@
 You can use batch normalizer like here
 ``` python
 import unittest
-from okrolearn.src.okrolearn.okrolearn import *
+from okrolearn.okrolearn import *
 class TestBatchNormLayer(unittest.TestCase):
     
     def setUp(self):
