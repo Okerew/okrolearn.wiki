@@ -1,7 +1,7 @@
 You can use encoders and decoders like here
 ---------------------
 ``` python
-from okrolearn.src.okrolearn.okrolearn import Encoder, Decoder, Tensor, np
+from okrolearn.okrolearn import Encoder, Decoder, Tensor, np
 def test_encoder_decoder():
     input_dim = 784  # e.g., for MNIST images (28x28)
     hidden_dims = [256, 128]
@@ -34,8 +34,8 @@ ________________
 Text managment
 -------------------
 ``` python
-from okrolearn.src.okrolearn.okrolearn import Encoder, Decoder
-from okrolearn.src.okrolearn.okroltext import TextToTensor, TensorToText
+from okrolearn.okrolearn import Encoder, Decoder
+from okrolearn.okroltext import TextToTensor, TensorToText
 # Example usage:
 vocabulary = ['a', 'b', 'c', ..., 'z', ' ', '<UNK>']  # Add all characters you expect in your text
 text_to_tensor = TextToTensor(vocabulary)
