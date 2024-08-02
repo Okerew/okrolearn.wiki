@@ -1,6 +1,6 @@
 You can use padding like here
 ``` python
-from okrolearn.src.okrolearn.okrolearn import *
+from okrolearn.okrolearn import *
 
 def test_padding_layers():
     # Create a small input tensor
