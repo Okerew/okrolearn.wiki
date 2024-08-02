@@ -1,6 +1,6 @@
 They can be used like here
 ``` python
-from okrolearn.src.okrolearn.okrolearn import Tensor, np
+from okrolearn.okrolearn import Tensor, np
 
 def test_tensor():
     np.random.seed(42)
