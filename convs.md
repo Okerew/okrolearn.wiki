@@ -56,7 +56,7 @@ _____________
 Conv2d
 ------------
 ``` python
-from okrolearn.src.okrolearn.okrolearn import *
+from okrolearn.okrolearn import *
 
 # Assuming the Conv2DLayer and Tensor classes are defined as in your provided code
 
@@ -127,7 +127,7 @@ _______________
 Conv3d
 ----------------
 ``` python
-from okrolearn.src.okrolearn.okrolearn import *
+from okrolearn.okrolearn import *
 
 def test_conv3d_layer():
     # Initialize layer
