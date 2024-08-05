@@ -16,3 +16,4 @@ If it is not working for you try installing it in a venv as venv is recommended.
 <br>
 In gpu version cupy is imported as np
 <br>
+Chatgpt was used for some of the docstrings, some of computing layers that would had a simmilar implementation just different formulas, math and dimensions.
