@@ -1,6 +1,7 @@
 # Adam Optimizer
 ``` python
 from okrolearn.okrolearn import *
+from okrolearn.optimizers import AdamOptimizer
 network = NeuralNetwork()
 network.add(DenseLayer(3, 4))
 network.add(ReLUActivationLayer())
@@ -31,6 +32,7 @@ Nadam optimizer
 ---------------
 ``` python
 from okrolearn.okrolearn import *
+from okrolearn.optimizers import NadamOptimizer
 network = NeuralNetwork()
 network.add(DenseLayer(3, 4))
 network.add(ReLUActivationLayer())
@@ -62,6 +64,7 @@ Adaelta
 -----------------
 ``` python
 from okrolearn.okrolearn import *
+from okrolearn.optimizers import AdaeltaOptimizer
 network = NeuralNetwork()
 network.add(DenseLayer(3, 4))
 network.add(ReLUActivationLayer())
