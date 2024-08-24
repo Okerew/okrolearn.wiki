@@ -1,0 +1,1 @@
+Here are the available soft layers to use, Softmax, Softsign, LogSoftmax, Sigmoid, Swish
