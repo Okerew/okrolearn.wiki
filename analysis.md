@@ -1,4 +1,4 @@
-Could you document this better You can use tha analazys module so okrolearn.src.okrolanalysis like here
+You can use tha analazys module so okrolearn.src.okrolanalysis like here
 ``` python
 from okrolearn.okrolearn import Tensor, np
 from okrolearn.okrolanalysis import DataAnalyzer
