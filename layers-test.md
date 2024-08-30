@@ -1,3 +1,5 @@
+This is a basic test which uses layers and optimizers, hyperparamaters etc.
+``` python
 from okrolearn.okrolearn import *
 from okrolearn.optimizers import SGDOptimizer, RMSPropOptimizer
 
@@ -102,3 +104,4 @@ test_inputs.plot(title="Test Input", xlabel="Feature", ylabel="Value")
 
 # Visualize test output distribution
 test_outputs.histogram(title="Test Output Distribution", xlabel="Output Value", ylabel="Frequency")
+```
